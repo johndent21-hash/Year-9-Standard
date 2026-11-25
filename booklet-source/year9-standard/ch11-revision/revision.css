@@ -1,0 +1,30 @@
+
+/* ===================== Chapter 11 revision worksheet (lessons 11.1 to 11.7): one strip per lesson, easy boxes a, b, c */
+.page.rv-page .content { gap: 2.2mm; }
+.rv-name { flex: none; display: flex; align-items: flex-end; gap: 2mm; font-size: 8pt; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gd-green); }
+.rv-name i { flex: 1; border-bottom: 0.35mm solid var(--charcoal); height: 5mm; }
+.rv-name i.short { flex: 0 0 40mm; }
+.rv-intro { flex: none; margin: 0; font-size: 8.5pt; color: var(--charcoal); }
+.rv-sec { flex: var(--g) 1 0; min-height: 0; display: flex; flex-direction: column; border: 0.4mm solid var(--gd-gold-line); border-radius: 2.2mm; background: var(--gd-gold-soft); padding: 1.4mm 1.8mm 1.8mm; gap: 1.4mm; }
+.rv-head { flex: none; display: flex; align-items: center; gap: 2.2mm; }
+.rv-head > b { background: var(--gd-green); color: #fff; font-size: 9pt; padding: 0.4mm 2mm; border-radius: 1mm; }
+.rv-title { font-weight: 700; font-size: 10pt; color: var(--gd-deep); white-space: nowrap; }
+.rv-hint { margin-left: auto; font-size: 8pt; color: var(--gd-green); background: #fff; border: 0.3mm solid var(--gd-gold-line); border-radius: 1mm; padding: 0.4mm 2mm; white-space: nowrap; }
+.rv-boxes { flex: 1 1 auto; min-height: 0; display: grid; gap: 1.8mm; grid-template-rows: minmax(0, 1fr); }
+.rv-box { min-width: 0; min-height: 0; overflow: hidden; display: flex; flex-direction: column; background: #fff; border: 0.35mm solid var(--gd-green); border-radius: 1.6mm; padding: 1.2mm 1.8mm 1.4mm; }
+.rv-q { flex: none; margin: 0; display: flex; gap: 1.5mm; font-size: 8.6pt; line-height: 1.28; }
+.rv-q > b { flex: none; width: 4.6mm; height: 4.6mm; border-radius: 50%; background: #fff; border: 0.35mm solid var(--gd-green); color: var(--gd-green); font-size: 7.5pt; display: flex; align-items: center; justify-content: center; }
+.rv-mid { flex: 1 1 auto; min-height: 0; display: flex; gap: 2mm; margin-top: 1mm; }
+.rv-fig { flex: none; }
+.rv-fig svg.graph { width: var(--w); }
+.rv-work { flex: 1 1 auto; min-width: 8mm; }
+.rv-ans { flex: none; display: flex; gap: 3mm; padding-top: 0.6mm; }
+.rv-ans span { flex: 1; display: flex; align-items: flex-end; gap: 1.2mm; min-width: 0; }
+.rv-ans b { flex: none; font-size: 8pt; color: var(--gd-green); }
+.rv-ans i { flex: 1; border-bottom: 0.3mm solid var(--charcoal); height: 5mm; }
+.rv-tick { flex: none; display: flex; align-items: center; gap: 3mm; font-size: 8.5pt; color: var(--charcoal); padding: 1.6mm 3mm; border-radius: 2mm; background: var(--gd-gold-soft); border: 0.4mm solid var(--gd-gold-line); }
+.rv-tick > b { color: var(--gd-deep); }
+.rv-tick span { display: flex; align-items: center; gap: 1mm; font-weight: 700; color: var(--gd-green); }
+.rv-tick span i { width: 3.6mm; height: 3.6mm; border: 0.35mm solid var(--gd-green); border-radius: 0.7mm; }
+/* the answers: parts lettered a, b, c */
+.ans-block ol { list-style-type: lower-alpha; }
